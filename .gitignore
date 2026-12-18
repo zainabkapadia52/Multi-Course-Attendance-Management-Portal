@@ -31,4 +31,4 @@ ENV/
 .env.local
 
 # Database files
-Module-B/*.db
+Module-B/*.db__MACOSX/
